@@ -1,0 +1,21 @@
+{
+  "name": "advanced-trading-bot",
+  "version": "1.0.0",
+  "description": "A web interface for an advanced trading bot.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "trading",
+    "bot",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
